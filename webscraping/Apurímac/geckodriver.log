@@ -1,0 +1,655 @@
+1728945046782	geckodriver	INFO	Listening on 127.0.0.1:1568
+1728945049883	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 9" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileroS6Xp"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1728945050627	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1728945050850	Marionette	INFO	Listening on port 1576
+WebDriver BiDi listening on ws://127.0.0.1:1569
+Read port: 1576
+1728945051127	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26990-mas-recursos-para-personas-con-discapacidad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26986-avanza-la-rehabilitacion-de-la-avenida-pachacutec-con-apoyo-de-empresarios-locales-vecinos-y-la-gestion-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26972-intensifican-operativos-para-ordenar-el-transito-vehicular-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26963-policia-retiene-a-8-menores-implicados-en-presunto-robo-agravado-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26960-imagen-del-senor-de-illanya-sera-restaurado-en-el-centro-de-restauracion-de-tipon, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26958-reunion-clave-para-abordar-la-amenaza-del-sistema-de-aguas-residuales-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26957-transportistas-de-abancay-y-otras-provincias-no-acataran-paro-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26953-i-e-e-miguel-grau-de-abancay-celebro-135-anos-de-vida-institucional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26951-beneficencia-de-abancay-inauguro-nuevos-nichos-y-la-remodelacion-de-pasadizos-en-el-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26944-promocion-1979-celebrara-a-lo-grande-el-135-aniversario-de-la-i-e-e-miguel-grau, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26935-realizaron-misa-de-8-dias-por-quien-en-vida-fue-johan-sequeiros-acero, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26934-municipalidad-de-abancay-realizo-con-exito-curso-de-capacitacion-en-educacion-y-seguridad-vial, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26923-municipalidad-de-abancay-y-vecinos-unen-esfuerzos-para-reparar-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26917-i-e-inicial-reyna-de-los-angeles-de-abancay-muy-pronto-sera-entregado-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26911-bomberos-voluntarios-de-abancay-dieron-charla-sobre-prevencion-de-incendios-forestales-a-tecnicos-de-campo-de-los-proyectos-de-la-dra-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26910-marcha-de-sensibilizacion-y-feria-informativa-por-el-mes-de-la-persona-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26900-demoleran-mercado-las-americas-por-deficiencias-en-su-construccion, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26899-municipalidad-de-abancay-realizo-cierre-y-premiacion-del-concurso-intercolegial-de-reciclaje-del-programa-educca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26898-reconocen-a-hombres-por-la-igualdad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26891-realizaron-vigilia-exigiendo-justicia-por-jazmin-asencios-pedraza-y-manuel-oyola-cusi, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26878-reconocen-a-destacadas-empresas-y-personalidades-que-contribuyen-al-desarrollo-economico-y-social-de-la-region, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26876-beneficencia-de-abancay-construye-nuevos-nichos-y-mejora-pasadizos-del-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26872-mujer-presuntamente-indigente-fue-hallada-sin-vida-en-el-parque-las-americas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26867-dieron-cristiana-sepultura-a-la-odontologa-jazmin-asencios-pedraza, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26856-municipalidad-de-abancay-inicia-recuperacion-de-fajas-marginales-en-chinchichaca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26854-lanzan-programacion-por-el-135-aniversario-de-la-i-e-e-miguel-grau-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26852-medallero-en-basquet-de-la-v-edicion-de-las-olimpiadas-miguel-grau-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26848-alumnas-y-docentes-de-la-i-e-nuestra-sra-de-las-mercedes-agradecieron-al-gobernador-por-el-apoyo-brindado, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26840-mavet-yupanqui-torres-campeona-nacional-de-kickboxing-rumbo-al-panamericano-en-chile, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26836-municipio-de-abancay-entrega-500-unidades-de-hierro-heminico-a-la-red-de-salud-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26835-municipalidad-de-abancay-continua-la-implementacion-de-bio-huertos-escolares, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26824-municipalidad-de-abancay-refuerza-el-control-y-orden-con-clausura-definitiva-de-discoteca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26815-municipalidad-de-abancay-toma-acciones-decisivas-contra-la-invasion-ilegal-de-areas-verdes-en-nuestra-ciudad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26812-exalumnos-de-la-i-e-e-miguel-grau-disputaran-torneo-de-basquet-este-fin-de-semana, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26803-realizaron-vigilia-contra-incendios-forestales-y-proteccion-de-la-amazonia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26802-policia-recupera-camioneta-con-orden-de-captura-vigente-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26786-dieron-cristiana-sepultura-a-la-docente-yanet-ortiz-ccoillo, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26784-marcha-de-sensibilizacion-por-la-seguridad-vial-en-apurimac-culmino-con-exito-rotundo, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26772-miguel-grauinos-vibraron-con-los-encuentros-de-voley-masculino, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26766-municipio-de-abancay-continua-apoyando-a-jovenes-deportistas-rumbo-a-juegos-escolares-deportivos-en-cusco, line 223: ReferenceError: Recaptcha is not defined
+1728945126394	Marionette	INFO	Stopped listening on port 1576
+Dynamically enable window occlusion 1
+1729540611389	geckodriver	INFO	Listening on 127.0.0.1:2408
+1729540614462	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 9" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilexeJPfT"
+1729540655159	geckodriver	INFO	Listening on 127.0.0.1:2450
+1729540658249	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 1" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilenspABw"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1729540658758	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1729540658954	Marionette	INFO	Listening on port 2458
+Read port: 2458
+WebDriver BiDi listening on ws://127.0.0.1:2451
+1729540659045	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27044-exito-en-la-10-campana-juntos-por-la-infancia-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27042-conmemoran-31-aniversario-de-la-i-e-santa-maria-de-laura-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27040-municipalidad-de-abancay-e-instituciones-participan-en-vigesimoprimera-sesion-extraordinaria-descentralizada-de-la-comision-especial-de-proteccion-a-la-infancia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27036-gobierno-regional-y-metraped-realizaron-ceremonia-de-homenaje-por-el-dia-nacional-de-las-personas-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27031-corporacion-juridica-lex-abogados-cumple-9-anos-de-servicio-en-abancay-y-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27029-policia-recupera-motocicleta-reportada-como-hurtada, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27020-municipalidad-de-abancay-e-instituciones-realizaron-la-caravana-multisectorial-por-el-dia-de-la-alimentacion-y-lucha-contra-la-anemia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27002-policia-y-el-municipio-realizo-diligencias-para-ubicar-a-sujeto-que-mato-un-can-a-pedradas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26998-abancay-contara-con-su-propia-unidad-basica-operativa-ubo-para-emergencias, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26996-imagen-del-senor-de-los-milagros-realizara-su-segundo-recorrido-por-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26994-centro-oftalmologico-monsenor-enrique-pelach-dono-lentes-a-adultos-mayores, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26990-mas-recursos-para-personas-con-discapacidad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26986-avanza-la-rehabilitacion-de-la-avenida-pachacutec-con-apoyo-de-empresarios-locales-vecinos-y-la-gestion-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26972-intensifican-operativos-para-ordenar-el-transito-vehicular-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26963-policia-retiene-a-8-menores-implicados-en-presunto-robo-agravado-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26960-imagen-del-senor-de-illanya-sera-restaurado-en-el-centro-de-restauracion-de-tipon, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26958-reunion-clave-para-abordar-la-amenaza-del-sistema-de-aguas-residuales-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26957-transportistas-de-abancay-y-otras-provincias-no-acataran-paro-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26953-i-e-e-miguel-grau-de-abancay-celebro-135-anos-de-vida-institucional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26951-beneficencia-de-abancay-inauguro-nuevos-nichos-y-la-remodelacion-de-pasadizos-en-el-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26944-promocion-1979-celebrara-a-lo-grande-el-135-aniversario-de-la-i-e-e-miguel-grau, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26935-realizaron-misa-de-8-dias-por-quien-en-vida-fue-johan-sequeiros-acero, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26934-municipalidad-de-abancay-realizo-con-exito-curso-de-capacitacion-en-educacion-y-seguridad-vial, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26923-municipalidad-de-abancay-y-vecinos-unen-esfuerzos-para-reparar-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26917-i-e-inicial-reyna-de-los-angeles-de-abancay-muy-pronto-sera-entregado-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26911-bomberos-voluntarios-de-abancay-dieron-charla-sobre-prevencion-de-incendios-forestales-a-tecnicos-de-campo-de-los-proyectos-de-la-dra-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26910-marcha-de-sensibilizacion-y-feria-informativa-por-el-mes-de-la-persona-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26900-demoleran-mercado-las-americas-por-deficiencias-en-su-construccion, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26899-municipalidad-de-abancay-realizo-cierre-y-premiacion-del-concurso-intercolegial-de-reciclaje-del-programa-educca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26898-reconocen-a-hombres-por-la-igualdad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26891-realizaron-vigilia-exigiendo-justicia-por-jazmin-asencios-pedraza-y-manuel-oyola-cusi, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26878-reconocen-a-destacadas-empresas-y-personalidades-que-contribuyen-al-desarrollo-economico-y-social-de-la-region, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26876-beneficencia-de-abancay-construye-nuevos-nichos-y-mejora-pasadizos-del-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26872-mujer-presuntamente-indigente-fue-hallada-sin-vida-en-el-parque-las-americas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26867-dieron-cristiana-sepultura-a-la-odontologa-jazmin-asencios-pedraza, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26856-municipalidad-de-abancay-inicia-recuperacion-de-fajas-marginales-en-chinchichaca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26854-lanzan-programacion-por-el-135-aniversario-de-la-i-e-e-miguel-grau-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26852-medallero-en-basquet-de-la-v-edicion-de-las-olimpiadas-miguel-grau-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26848-alumnas-y-docentes-de-la-i-e-nuestra-sra-de-las-mercedes-agradecieron-al-gobernador-por-el-apoyo-brindado, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26840-mavet-yupanqui-torres-campeona-nacional-de-kickboxing-rumbo-al-panamericano-en-chile, line 223: ReferenceError: Recaptcha is not defined
+1729540747932	Marionette	INFO	Stopped listening on port 2458
+Dynamically enable window occlusion 1
+1729786248744	geckodriver	INFO	Listening on 127.0.0.1:2067
+1729786251867	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilebNSpGG"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1729786252476	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1729786252681	Marionette	INFO	Listening on port 2093
+WebDriver BiDi listening on ws://127.0.0.1:2068
+Read port: 2093
+1729786252960	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27056-gobernador-regional-realizo-visita-de-inspeccion-a-la-construccion-de-la-i-e-i-reyna-de-los-angeles-de-abancay-para-su-pronta-entrega-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27052-se-inauguro-la-nueva-y-moderna-infraestructura-de-la-iglesia-adventista-central-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27051-continuan-los-trabajos-de-mantenimiento-en-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27044-exito-en-la-10-campana-juntos-por-la-infancia-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27042-conmemoran-31-aniversario-de-la-i-e-santa-maria-de-laura-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27040-municipalidad-de-abancay-e-instituciones-participan-en-vigesimoprimera-sesion-extraordinaria-descentralizada-de-la-comision-especial-de-proteccion-a-la-infancia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: resource://gre/actors/ContentMetaChild.sys.mjs, line 179: InvalidStateError: JSWindowActorChild.sendAsyncMessage: JSWindowActorChild cannot send at the moment
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27036-gobierno-regional-y-metraped-realizaron-ceremonia-de-homenaje-por-el-dia-nacional-de-las-personas-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27031-corporacion-juridica-lex-abogados-cumple-9-anos-de-servicio-en-abancay-y-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27029-policia-recupera-motocicleta-reportada-como-hurtada, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27020-municipalidad-de-abancay-e-instituciones-realizaron-la-caravana-multisectorial-por-el-dia-de-la-alimentacion-y-lucha-contra-la-anemia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27002-policia-y-el-municipio-realizo-diligencias-para-ubicar-a-sujeto-que-mato-un-can-a-pedradas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26998-abancay-contara-con-su-propia-unidad-basica-operativa-ubo-para-emergencias, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26996-imagen-del-senor-de-los-milagros-realizara-su-segundo-recorrido-por-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26994-centro-oftalmologico-monsenor-enrique-pelach-dono-lentes-a-adultos-mayores, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26990-mas-recursos-para-personas-con-discapacidad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26986-avanza-la-rehabilitacion-de-la-avenida-pachacutec-con-apoyo-de-empresarios-locales-vecinos-y-la-gestion-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26972-intensifican-operativos-para-ordenar-el-transito-vehicular-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26963-policia-retiene-a-8-menores-implicados-en-presunto-robo-agravado-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26960-imagen-del-senor-de-illanya-sera-restaurado-en-el-centro-de-restauracion-de-tipon, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26958-reunion-clave-para-abordar-la-amenaza-del-sistema-de-aguas-residuales-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26957-transportistas-de-abancay-y-otras-provincias-no-acataran-paro-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26953-i-e-e-miguel-grau-de-abancay-celebro-135-anos-de-vida-institucional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26951-beneficencia-de-abancay-inauguro-nuevos-nichos-y-la-remodelacion-de-pasadizos-en-el-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26944-promocion-1979-celebrara-a-lo-grande-el-135-aniversario-de-la-i-e-e-miguel-grau, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26935-realizaron-misa-de-8-dias-por-quien-en-vida-fue-johan-sequeiros-acero, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26934-municipalidad-de-abancay-realizo-con-exito-curso-de-capacitacion-en-educacion-y-seguridad-vial, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26923-municipalidad-de-abancay-y-vecinos-unen-esfuerzos-para-reparar-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26917-i-e-inicial-reyna-de-los-angeles-de-abancay-muy-pronto-sera-entregado-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26911-bomberos-voluntarios-de-abancay-dieron-charla-sobre-prevencion-de-incendios-forestales-a-tecnicos-de-campo-de-los-proyectos-de-la-dra-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26910-marcha-de-sensibilizacion-y-feria-informativa-por-el-mes-de-la-persona-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26900-demoleran-mercado-las-americas-por-deficiencias-en-su-construccion, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26899-municipalidad-de-abancay-realizo-cierre-y-premiacion-del-concurso-intercolegial-de-reciclaje-del-programa-educca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26898-reconocen-a-hombres-por-la-igualdad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26891-realizaron-vigilia-exigiendo-justicia-por-jazmin-asencios-pedraza-y-manuel-oyola-cusi, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26878-reconocen-a-destacadas-empresas-y-personalidades-que-contribuyen-al-desarrollo-economico-y-social-de-la-region, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26876-beneficencia-de-abancay-construye-nuevos-nichos-y-mejora-pasadizos-del-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26872-mujer-presuntamente-indigente-fue-hallada-sin-vida-en-el-parque-las-americas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26867-dieron-cristiana-sepultura-a-la-odontologa-jazmin-asencios-pedraza, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26856-municipalidad-de-abancay-inicia-recuperacion-de-fajas-marginales-en-chinchichaca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26854-lanzan-programacion-por-el-135-aniversario-de-la-i-e-e-miguel-grau-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+1729786342355	Marionette	INFO	Stopped listening on port 2093
+Dynamically enable window occlusion 1
+1729786590586	geckodriver	INFO	Listening on 127.0.0.1:2181
+1729786593643	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 2" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileiDZOuG"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1729786594260	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1729786594467	Marionette	INFO	Listening on port 2189
+WebDriver BiDi listening on ws://127.0.0.1:2182
+Read port: 2189
+1729786594694	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27056-gobernador-regional-realizo-visita-de-inspeccion-a-la-construccion-de-la-i-e-i-reyna-de-los-angeles-de-abancay-para-su-pronta-entrega-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27052-se-inauguro-la-nueva-y-moderna-infraestructura-de-la-iglesia-adventista-central-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27051-continuan-los-trabajos-de-mantenimiento-en-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27044-exito-en-la-10-campana-juntos-por-la-infancia-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: resource://gre/actors/ContentMetaChild.sys.mjs, line 179: InvalidStateError: JSWindowActorChild.sendAsyncMessage: JSWindowActorChild cannot send at the moment
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27042-conmemoran-31-aniversario-de-la-i-e-santa-maria-de-laura-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27040-municipalidad-de-abancay-e-instituciones-participan-en-vigesimoprimera-sesion-extraordinaria-descentralizada-de-la-comision-especial-de-proteccion-a-la-infancia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: resource://gre/actors/ContentMetaChild.sys.mjs, line 179: InvalidStateError: JSWindowActorChild.sendAsyncMessage: JSWindowActorChild cannot send at the moment
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27036-gobierno-regional-y-metraped-realizaron-ceremonia-de-homenaje-por-el-dia-nacional-de-las-personas-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27031-corporacion-juridica-lex-abogados-cumple-9-anos-de-servicio-en-abancay-y-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27029-policia-recupera-motocicleta-reportada-como-hurtada, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27020-municipalidad-de-abancay-e-instituciones-realizaron-la-caravana-multisectorial-por-el-dia-de-la-alimentacion-y-lucha-contra-la-anemia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27002-policia-y-el-municipio-realizo-diligencias-para-ubicar-a-sujeto-que-mato-un-can-a-pedradas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26998-abancay-contara-con-su-propia-unidad-basica-operativa-ubo-para-emergencias, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26996-imagen-del-senor-de-los-milagros-realizara-su-segundo-recorrido-por-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26994-centro-oftalmologico-monsenor-enrique-pelach-dono-lentes-a-adultos-mayores, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26990-mas-recursos-para-personas-con-discapacidad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26986-avanza-la-rehabilitacion-de-la-avenida-pachacutec-con-apoyo-de-empresarios-locales-vecinos-y-la-gestion-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26972-intensifican-operativos-para-ordenar-el-transito-vehicular-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26963-policia-retiene-a-8-menores-implicados-en-presunto-robo-agravado-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26960-imagen-del-senor-de-illanya-sera-restaurado-en-el-centro-de-restauracion-de-tipon, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26958-reunion-clave-para-abordar-la-amenaza-del-sistema-de-aguas-residuales-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26957-transportistas-de-abancay-y-otras-provincias-no-acataran-paro-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26953-i-e-e-miguel-grau-de-abancay-celebro-135-anos-de-vida-institucional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26951-beneficencia-de-abancay-inauguro-nuevos-nichos-y-la-remodelacion-de-pasadizos-en-el-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26944-promocion-1979-celebrara-a-lo-grande-el-135-aniversario-de-la-i-e-e-miguel-grau, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26935-realizaron-misa-de-8-dias-por-quien-en-vida-fue-johan-sequeiros-acero, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26934-municipalidad-de-abancay-realizo-con-exito-curso-de-capacitacion-en-educacion-y-seguridad-vial, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: resource://gre/actors/ContentMetaChild.sys.mjs, line 179: InvalidStateError: JSWindowActorChild.sendAsyncMessage: JSWindowActorChild cannot send at the moment
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26923-municipalidad-de-abancay-y-vecinos-unen-esfuerzos-para-reparar-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26917-i-e-inicial-reyna-de-los-angeles-de-abancay-muy-pronto-sera-entregado-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26911-bomberos-voluntarios-de-abancay-dieron-charla-sobre-prevencion-de-incendios-forestales-a-tecnicos-de-campo-de-los-proyectos-de-la-dra-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26910-marcha-de-sensibilizacion-y-feria-informativa-por-el-mes-de-la-persona-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26900-demoleran-mercado-las-americas-por-deficiencias-en-su-construccion, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26899-municipalidad-de-abancay-realizo-cierre-y-premiacion-del-concurso-intercolegial-de-reciclaje-del-programa-educca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26898-reconocen-a-hombres-por-la-igualdad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26891-realizaron-vigilia-exigiendo-justicia-por-jazmin-asencios-pedraza-y-manuel-oyola-cusi, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26878-reconocen-a-destacadas-empresas-y-personalidades-que-contribuyen-al-desarrollo-economico-y-social-de-la-region, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26876-beneficencia-de-abancay-construye-nuevos-nichos-y-mejora-pasadizos-del-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26872-mujer-presuntamente-indigente-fue-hallada-sin-vida-en-el-parque-las-americas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26867-dieron-cristiana-sepultura-a-la-odontologa-jazmin-asencios-pedraza, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26856-municipalidad-de-abancay-inicia-recuperacion-de-fajas-marginales-en-chinchichaca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26854-lanzan-programacion-por-el-135-aniversario-de-la-i-e-e-miguel-grau-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+1729786686152	Marionette	INFO	Stopped listening on port 2189
+Dynamically enable window occlusion 1
+1730230362211	geckodriver	INFO	Listening on 127.0.0.1:1874
+1730230365292	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 5" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileCoIEFD"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1730230365693	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1730230365850	Marionette	INFO	Listening on port 1883
+WebDriver BiDi listening on ws://127.0.0.1:1875
+Read port: 1883
+1730230366018	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27114-hallan-cuerpo-de-hombre-sin-vida-en-bellavista, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27113-beneficencia-de-abancay-realiza-importantes-remodelaciones-en-el-cementerio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27105-municipalidad-de-abancay-rindio-homenaje-al-senor-de-los-milagros, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27092-un-viaje-cultural-por-los-simbolos-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27090-municipalidad-de-abancay-y-caritas-refuerzan-compromiso-con-el-desarrollo-de-la-provincia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27056-gobernador-regional-realizo-visita-de-inspeccion-a-la-construccion-de-la-i-e-i-reyna-de-los-angeles-de-abancay-para-su-pronta-entrega-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27052-se-inauguro-la-nueva-y-moderna-infraestructura-de-la-iglesia-adventista-central-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27051-continuan-los-trabajos-de-mantenimiento-en-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27044-exito-en-la-10-campana-juntos-por-la-infancia-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27042-conmemoran-31-aniversario-de-la-i-e-santa-maria-de-laura-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27040-municipalidad-de-abancay-e-instituciones-participan-en-vigesimoprimera-sesion-extraordinaria-descentralizada-de-la-comision-especial-de-proteccion-a-la-infancia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27036-gobierno-regional-y-metraped-realizaron-ceremonia-de-homenaje-por-el-dia-nacional-de-las-personas-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27031-corporacion-juridica-lex-abogados-cumple-9-anos-de-servicio-en-abancay-y-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27029-policia-recupera-motocicleta-reportada-como-hurtada, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27020-municipalidad-de-abancay-e-instituciones-realizaron-la-caravana-multisectorial-por-el-dia-de-la-alimentacion-y-lucha-contra-la-anemia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27002-policia-y-el-municipio-realizo-diligencias-para-ubicar-a-sujeto-que-mato-un-can-a-pedradas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26998-abancay-contara-con-su-propia-unidad-basica-operativa-ubo-para-emergencias, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26996-imagen-del-senor-de-los-milagros-realizara-su-segundo-recorrido-por-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26994-centro-oftalmologico-monsenor-enrique-pelach-dono-lentes-a-adultos-mayores, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26990-mas-recursos-para-personas-con-discapacidad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26986-avanza-la-rehabilitacion-de-la-avenida-pachacutec-con-apoyo-de-empresarios-locales-vecinos-y-la-gestion-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26972-intensifican-operativos-para-ordenar-el-transito-vehicular-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26963-policia-retiene-a-8-menores-implicados-en-presunto-robo-agravado-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26960-imagen-del-senor-de-illanya-sera-restaurado-en-el-centro-de-restauracion-de-tipon, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26958-reunion-clave-para-abordar-la-amenaza-del-sistema-de-aguas-residuales-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26957-transportistas-de-abancay-y-otras-provincias-no-acataran-paro-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26953-i-e-e-miguel-grau-de-abancay-celebro-135-anos-de-vida-institucional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26951-beneficencia-de-abancay-inauguro-nuevos-nichos-y-la-remodelacion-de-pasadizos-en-el-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26944-promocion-1979-celebrara-a-lo-grande-el-135-aniversario-de-la-i-e-e-miguel-grau, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26935-realizaron-misa-de-8-dias-por-quien-en-vida-fue-johan-sequeiros-acero, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26934-municipalidad-de-abancay-realizo-con-exito-curso-de-capacitacion-en-educacion-y-seguridad-vial, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26923-municipalidad-de-abancay-y-vecinos-unen-esfuerzos-para-reparar-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26917-i-e-inicial-reyna-de-los-angeles-de-abancay-muy-pronto-sera-entregado-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26911-bomberos-voluntarios-de-abancay-dieron-charla-sobre-prevencion-de-incendios-forestales-a-tecnicos-de-campo-de-los-proyectos-de-la-dra-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26910-marcha-de-sensibilizacion-y-feria-informativa-por-el-mes-de-la-persona-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26900-demoleran-mercado-las-americas-por-deficiencias-en-su-construccion, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26899-municipalidad-de-abancay-realizo-cierre-y-premiacion-del-concurso-intercolegial-de-reciclaje-del-programa-educca, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26898-reconocen-a-hombres-por-la-igualdad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26891-realizaron-vigilia-exigiendo-justicia-por-jazmin-asencios-pedraza-y-manuel-oyola-cusi, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26878-reconocen-a-destacadas-empresas-y-personalidades-que-contribuyen-al-desarrollo-economico-y-social-de-la-region, line 223: ReferenceError: Recaptcha is not defined
+1730230461433	Marionette	INFO	Stopped listening on port 1883
+Dynamically enable window occlusion 1
+1730815384735	geckodriver	INFO	Listening on 127.0.0.1:1467
+1730815387761	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileGLDt6m"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1730815388511	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1730815388775	Marionette	INFO	Listening on port 1475
+Read port: 1475
+WebDriver BiDi listening on ws://127.0.0.1:1468
+1730815388890	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27166-beneficencia-de-abancay-inauguro-obras-de-remodelacion-en-el-cementerio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27165-hoy-se-realizara-el-simulacro-nacional-multipeligro-de-sismo-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27160-facultad-de-educacion-y-ciencias-sociales-de-la-unamba-realizo-induccion-a-nuevos-ingresantes, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27153-con-diversas-actividades-abancay-celebro-sus-150-anos-de-elevacion-de-villa-a-ciudad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27145-cementerio-de-condebamba-recibira-visita-de-familiares-de-5-mil-difuntos-enterrados, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27142-municipalidad-de-abancay-impulsa-la-educacion-con-la-i-feria-de-orientacion-vocacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27134-familia-de-4-integrantes-sufre-graves-quemaduras-por-deflagracion-de-gas-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27132-municipio-de-abancay-declara-feriado-provincial-el-lunes-4-de-noviembre, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27131-concierto-en-honor-a-los-150-anos-de-abancay-emociona-con-la-voz-de-margoth-mantilla, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27128-la-municipalidad-de-abancay-celebra-la-inclusion-en-el-2do-festival-danzando-sin-barreras, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27114-hallan-cuerpo-de-hombre-sin-vida-en-bellavista, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27113-beneficencia-de-abancay-realiza-importantes-remodelaciones-en-el-cementerio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27105-municipalidad-de-abancay-rindio-homenaje-al-senor-de-los-milagros, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27092-un-viaje-cultural-por-los-simbolos-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27090-municipalidad-de-abancay-y-caritas-refuerzan-compromiso-con-el-desarrollo-de-la-provincia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27056-gobernador-regional-realizo-visita-de-inspeccion-a-la-construccion-de-la-i-e-i-reyna-de-los-angeles-de-abancay-para-su-pronta-entrega-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27052-se-inauguro-la-nueva-y-moderna-infraestructura-de-la-iglesia-adventista-central-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27051-continuan-los-trabajos-de-mantenimiento-en-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27044-exito-en-la-10-campana-juntos-por-la-infancia-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27042-conmemoran-31-aniversario-de-la-i-e-santa-maria-de-laura-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27040-municipalidad-de-abancay-e-instituciones-participan-en-vigesimoprimera-sesion-extraordinaria-descentralizada-de-la-comision-especial-de-proteccion-a-la-infancia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27036-gobierno-regional-y-metraped-realizaron-ceremonia-de-homenaje-por-el-dia-nacional-de-las-personas-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27031-corporacion-juridica-lex-abogados-cumple-9-anos-de-servicio-en-abancay-y-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27029-policia-recupera-motocicleta-reportada-como-hurtada, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27020-municipalidad-de-abancay-e-instituciones-realizaron-la-caravana-multisectorial-por-el-dia-de-la-alimentacion-y-lucha-contra-la-anemia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27002-policia-y-el-municipio-realizo-diligencias-para-ubicar-a-sujeto-que-mato-un-can-a-pedradas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26998-abancay-contara-con-su-propia-unidad-basica-operativa-ubo-para-emergencias, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26996-imagen-del-senor-de-los-milagros-realizara-su-segundo-recorrido-por-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26994-centro-oftalmologico-monsenor-enrique-pelach-dono-lentes-a-adultos-mayores, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26990-mas-recursos-para-personas-con-discapacidad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26986-avanza-la-rehabilitacion-de-la-avenida-pachacutec-con-apoyo-de-empresarios-locales-vecinos-y-la-gestion-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26972-intensifican-operativos-para-ordenar-el-transito-vehicular-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26963-policia-retiene-a-8-menores-implicados-en-presunto-robo-agravado-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26960-imagen-del-senor-de-illanya-sera-restaurado-en-el-centro-de-restauracion-de-tipon, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26958-reunion-clave-para-abordar-la-amenaza-del-sistema-de-aguas-residuales-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26957-transportistas-de-abancay-y-otras-provincias-no-acataran-paro-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26953-i-e-e-miguel-grau-de-abancay-celebro-135-anos-de-vida-institucional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26951-beneficencia-de-abancay-inauguro-nuevos-nichos-y-la-remodelacion-de-pasadizos-en-el-cementerio-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26944-promocion-1979-celebrara-a-lo-grande-el-135-aniversario-de-la-i-e-e-miguel-grau, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26935-realizaron-misa-de-8-dias-por-quien-en-vida-fue-johan-sequeiros-acero, line 223: ReferenceError: Recaptcha is not defined
+1730815472527	Marionette	INFO	Stopped listening on port 1475
+Dynamically enable window occlusion 1
+1731344931956	geckodriver	INFO	Listening on 127.0.0.1:5509
+1731344935003	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileSry578"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731344935555	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731344935827	Marionette	INFO	Listening on port 5517
+WebDriver BiDi listening on ws://127.0.0.1:5510
+Read port: 5517
+1731344936077	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27211-con-gran-exito-se-realizo-el-i-concurso-de-canto-y-poesia-a-mi-abancay-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27201-abancay-contara-con-pool-de-maquinaria-pesada-para-la-atencion-de-emergencias-en-toda-la-region, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27187-raul-pena-inaugura-nueva-infraestructura-vial-que-beneficia-a-cientos-de-vecinos, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27185-alcalde-raul-pena-brinda-su-respaldo-al-club-cienciano-junior, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27178-periodistas-visitan-obras-ejecutadas-por-el-gobierno-regional-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27177-reunion-entre-la-municipalidad-de-abancay-y-el-programa-gfp-subnacional-de-la-cooperacion-suiza-impulsa-mejoras-en-la-gestion-publica-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27166-beneficencia-de-abancay-inauguro-obras-de-remodelacion-en-el-cementerio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27165-hoy-se-realizara-el-simulacro-nacional-multipeligro-de-sismo-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27160-facultad-de-educacion-y-ciencias-sociales-de-la-unamba-realizo-induccion-a-nuevos-ingresantes, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27153-con-diversas-actividades-abancay-celebro-sus-150-anos-de-elevacion-de-villa-a-ciudad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27145-cementerio-de-condebamba-recibira-visita-de-familiares-de-5-mil-difuntos-enterrados, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27142-municipalidad-de-abancay-impulsa-la-educacion-con-la-i-feria-de-orientacion-vocacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27134-familia-de-4-integrantes-sufre-graves-quemaduras-por-deflagracion-de-gas-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27132-municipio-de-abancay-declara-feriado-provincial-el-lunes-4-de-noviembre, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27131-concierto-en-honor-a-los-150-anos-de-abancay-emociona-con-la-voz-de-margoth-mantilla, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27128-la-municipalidad-de-abancay-celebra-la-inclusion-en-el-2do-festival-danzando-sin-barreras, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27114-hallan-cuerpo-de-hombre-sin-vida-en-bellavista, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27113-beneficencia-de-abancay-realiza-importantes-remodelaciones-en-el-cementerio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27105-municipalidad-de-abancay-rindio-homenaje-al-senor-de-los-milagros, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27092-un-viaje-cultural-por-los-simbolos-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27090-municipalidad-de-abancay-y-caritas-refuerzan-compromiso-con-el-desarrollo-de-la-provincia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27056-gobernador-regional-realizo-visita-de-inspeccion-a-la-construccion-de-la-i-e-i-reyna-de-los-angeles-de-abancay-para-su-pronta-entrega-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27052-se-inauguro-la-nueva-y-moderna-infraestructura-de-la-iglesia-adventista-central-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27051-continuan-los-trabajos-de-mantenimiento-en-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27044-exito-en-la-10-campana-juntos-por-la-infancia-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27042-conmemoran-31-aniversario-de-la-i-e-santa-maria-de-laura-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27040-municipalidad-de-abancay-e-instituciones-participan-en-vigesimoprimera-sesion-extraordinaria-descentralizada-de-la-comision-especial-de-proteccion-a-la-infancia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27036-gobierno-regional-y-metraped-realizaron-ceremonia-de-homenaje-por-el-dia-nacional-de-las-personas-con-discapacidad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27031-corporacion-juridica-lex-abogados-cumple-9-anos-de-servicio-en-abancay-y-apurimac, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27029-policia-recupera-motocicleta-reportada-como-hurtada, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27020-municipalidad-de-abancay-e-instituciones-realizaron-la-caravana-multisectorial-por-el-dia-de-la-alimentacion-y-lucha-contra-la-anemia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27002-policia-y-el-municipio-realizo-diligencias-para-ubicar-a-sujeto-que-mato-un-can-a-pedradas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26998-abancay-contara-con-su-propia-unidad-basica-operativa-ubo-para-emergencias, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26996-imagen-del-senor-de-los-milagros-realizara-su-segundo-recorrido-por-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26994-centro-oftalmologico-monsenor-enrique-pelach-dono-lentes-a-adultos-mayores, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26990-mas-recursos-para-personas-con-discapacidad-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26986-avanza-la-rehabilitacion-de-la-avenida-pachacutec-con-apoyo-de-empresarios-locales-vecinos-y-la-gestion-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26972-intensifican-operativos-para-ordenar-el-transito-vehicular-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26963-policia-retiene-a-8-menores-implicados-en-presunto-robo-agravado-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/26960-imagen-del-senor-de-illanya-sera-restaurado-en-el-centro-de-restauracion-de-tipon, line 223: ReferenceError: Recaptcha is not defined
+1731345012499	Marionette	INFO	Stopped listening on port 5517
+Dynamically enable window occlusion 1
+1731948455684	geckodriver	INFO	Listening on 127.0.0.1:4517
+1731948458762	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile3sx32u"
+1731948663820	geckodriver	INFO	Listening on 127.0.0.1:4594
+1731948666877	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 5" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileYwxBmH"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731948667434	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731948667743	Marionette	INFO	Listening on port 4602
+WebDriver BiDi listening on ws://127.0.0.1:4595
+Read port: 4602
+1731948667979	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27262-alcalde-raul-pena-reafirma-su-compromiso-con-el-deporte-escolar-y-el-empoderamiento-femenino-en-el-futbol-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27260-tenso-momento-entre-policias-y-comerciantes-del-mercado-en-la-av-venezuela, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27255-pequenos-de-la-i-e-familia-sagrada-de-abancay-realizan-gran-feria-ecologica, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27253-policlinico-las-americas-de-abancay-realizo-campana-de-despistaje-de-diabetes, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27246-municipalidad-de-abancay-realiza-operativo-de-liberacion-de-zonas-rigidas-para-garantizar-el-orden-y-la-seguridad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27242-fallecio-musico-lambramino-alberto-sarmiento, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27234-mercados-obreros-y-agricultores-se-movilizaran-en-respaldo-al-paro-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27228-abanquino-maykol-velasque-gana-la-maraton-mas-alta-del-mundo, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27220-anuncian-organizacion-del-segundo-festival-gastronomico-apu-tallarin-tamburco-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27219-continua-con-los-trabajos-de-remodelacion-y-ampliacion-del-estadio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27211-con-gran-exito-se-realizo-el-i-concurso-de-canto-y-poesia-a-mi-abancay-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27201-abancay-contara-con-pool-de-maquinaria-pesada-para-la-atencion-de-emergencias-en-toda-la-region, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27187-raul-pena-inaugura-nueva-infraestructura-vial-que-beneficia-a-cientos-de-vecinos, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27185-alcalde-raul-pena-brinda-su-respaldo-al-club-cienciano-junior, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27178-periodistas-visitan-obras-ejecutadas-por-el-gobierno-regional-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27177-reunion-entre-la-municipalidad-de-abancay-y-el-programa-gfp-subnacional-de-la-cooperacion-suiza-impulsa-mejoras-en-la-gestion-publica-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27166-beneficencia-de-abancay-inauguro-obras-de-remodelacion-en-el-cementerio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27165-hoy-se-realizara-el-simulacro-nacional-multipeligro-de-sismo-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27160-facultad-de-educacion-y-ciencias-sociales-de-la-unamba-realizo-induccion-a-nuevos-ingresantes, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27153-con-diversas-actividades-abancay-celebro-sus-150-anos-de-elevacion-de-villa-a-ciudad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27145-cementerio-de-condebamba-recibira-visita-de-familiares-de-5-mil-difuntos-enterrados, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27142-municipalidad-de-abancay-impulsa-la-educacion-con-la-i-feria-de-orientacion-vocacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27134-familia-de-4-integrantes-sufre-graves-quemaduras-por-deflagracion-de-gas-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27132-municipio-de-abancay-declara-feriado-provincial-el-lunes-4-de-noviembre, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27131-concierto-en-honor-a-los-150-anos-de-abancay-emociona-con-la-voz-de-margoth-mantilla, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27128-la-municipalidad-de-abancay-celebra-la-inclusion-en-el-2do-festival-danzando-sin-barreras, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27114-hallan-cuerpo-de-hombre-sin-vida-en-bellavista, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27113-beneficencia-de-abancay-realiza-importantes-remodelaciones-en-el-cementerio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27105-municipalidad-de-abancay-rindio-homenaje-al-senor-de-los-milagros, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27092-un-viaje-cultural-por-los-simbolos-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27090-municipalidad-de-abancay-y-caritas-refuerzan-compromiso-con-el-desarrollo-de-la-provincia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27056-gobernador-regional-realizo-visita-de-inspeccion-a-la-construccion-de-la-i-e-i-reyna-de-los-angeles-de-abancay-para-su-pronta-entrega-a-la-poblacion-estudiantil, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27052-se-inauguro-la-nueva-y-moderna-infraestructura-de-la-iglesia-adventista-central-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27051-continuan-los-trabajos-de-mantenimiento-en-la-avenida-pachacutec, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27044-exito-en-la-10-campana-juntos-por-la-infancia-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27042-conmemoran-31-aniversario-de-la-i-e-santa-maria-de-laura-de-abancay, line 223: ReferenceError: Recaptcha is not defined
+1731948761986	Marionette	INFO	Stopped listening on port 4602
+Dynamically enable window occlusion 1
+1731951510458	geckodriver	INFO	Listening on 127.0.0.1:7266
+1731951513526	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--headless" "--disable-gpu" "--no-sandbox" ... 7" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileEPdYGL"
+*** You are running in headless mode.
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731951514056	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-disable-gpu"
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1731951514226	Marionette	INFO	Listening on port 7274
+Read port: 7274
+WebDriver BiDi listening on ws://127.0.0.1:7267
+1731951514313	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+console.error: ({})
+1731951515780	Marionette	INFO	Stopped listening on port 7274
+Dynamically enable window occlusion 1
+console.warn: services.settings: main/search-categorization sync interrupted by shutdown
+console.error: services.settings: 
+  main/fingerprinting-protection-overrides Signature failed  [Exception... "<no message>"  nsresult: "0x8046001e (<unknown>)"  location: "JS frame :: resource://gre/modules/ServiceRequest.sys.mjs :: open :: line 128"  data: no]
+console.error: ({})
+console.error: services.settings: 
+  main/query-stripping Signature failed  TypeError: NetworkError: Network request failed
+console.error: (new NetworkError("Network error: TypeError: NetworkError: Network request failed", "resource://services-settings/RemoteSettingsClient.sys.mjs", 107))
+console.error: (new StorageError("Storage error: Error: IndexedDB: main/tracking-protection-lists list() IndexedDB:  execute() The application is shutting down", "resource://services-settings/RemoteSettingsClient.sys.mjs", 153))
+1731951557701	geckodriver	INFO	Listening on 127.0.0.1:7360
+1731951560721	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--headless" "--disable-gpu" "--no-sandbox" ... 1" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile0TKcdY"
+*** You are running in headless mode.
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731951561236	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-disable-gpu"
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1731951561418	Marionette	INFO	Listening on port 7369
+Read port: 7369
+WebDriver BiDi listening on ws://127.0.0.1:7361
+1731951561501	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+console.error: ({})
+1731951581606	geckodriver	INFO	Listening on 127.0.0.1:7386
+1731951584660	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--headless" "--disable-gpu" "--no-sandbox" ... 7" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileMAoIqz"
+*** You are running in headless mode.
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731951585147	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-disable-gpu"
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1731951585322	Marionette	INFO	Listening on port 7394
+WebDriver BiDi listening on ws://127.0.0.1:7387
+Read port: 7394
+1731951585525	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+console.error: ({})
+1731951586884	Marionette	INFO	Stopped listening on port 7394
+Dynamically enable window occlusion 1
+console.warn: services.settings: main/search-categorization sync interrupted by shutdown
+console.error: services.settings: 
+  main/query-stripping Signature failed  TypeError: NetworkError: Network request failed
+console.error: services.settings: 
+  main/fingerprinting-protection-overrides Signature failed  TypeError: NetworkError: Network request failed
+console.error: (new NetworkError("Network error: TypeError: NetworkError: Network request failed", "resource://services-settings/RemoteSettingsClient.sys.mjs", 107))
+console.error: (new NetworkError("Network error: TypeError: NetworkError: Network request failed", "resource://services-settings/RemoteSettingsClient.sys.mjs", 107))
+console.error: services.settings: 
+  main/tracking-protection-lists Signature failed  [Exception... "<no message>"  nsresult: "0x8046001e (<unknown>)"  location: "JS frame :: resource://gre/modules/ServiceRequest.sys.mjs :: open :: line 128"  data: no]
+console.error: ({})
+1732555845703	geckodriver	INFO	Listening on 127.0.0.1:2067
+1732555848778	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileHIR9Pf"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732555849320	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732555849569	Marionette	INFO	Listening on port 2075
+Read port: 2075
+WebDriver BiDi listening on ws://127.0.0.1:2068
+1732555849672	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27333-puente-pachachaca-sera-iluminado-por-primera-vez-marcando-un-hito-de-progreso-y-revalorizacion-cultural, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27319-municipalidad-de-abancay-lanza-plan-de-acciones-para-una-navidad-segura-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27310-familiares-de-joven-que-fallecio-en-la-comisaria-de-abancay-exigen-justicia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27307-municipalidad-de-abancay-trabaja-en-la-solucion-de-saldos-presupuestales-para-asegurar-nuevos-financiamientos, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27305-hospital-regional-de-abancay-cumple-61-anos-al-servicio-de-la-poblacion, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27304-municipalidad-de-abancay-reconoce-y-agradece-contribucion-de-destacados-escritores, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27294-inicio-la-xxxiii-reunion-del-directorio-de-la-red-latinoamericana-de-bosques-modelo, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27289-copiloto-de-accidente-de-mototaxi-fallecio-luego-que-le-amputaron-la-pierna, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27288-hospital-guillermo-diaz-de-la-vega-de-abancay-cumplira-61-anos-de-vida-institucional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27285-municipalidad-de-abancay-presente-en-conmemoracion-del-dia-mundial-de-las-victimas-de-accidentes-de-transito, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27283-delegacion-de-la-i-e-la-salle-abancay-participan-en-los-juegos-florales-escolares-nacionales-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27278-autoridades-y-poblacion-de-abancay-defienden-hospital-guillermo-diaz, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27275-conductor-en-aparente-estado-de-ebriedad-colisiono-su-motocarga-con-un-poste-y-copiloto-queda-grave, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27270-vecinos-se-enfrentaron-a-riachuelos-para-que-sus-viviendas-no-sean-inundadas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27266-autoridades-izaron-el-pabellon-nacional-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27262-alcalde-raul-pena-reafirma-su-compromiso-con-el-deporte-escolar-y-el-empoderamiento-femenino-en-el-futbol-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27260-tenso-momento-entre-policias-y-comerciantes-del-mercado-en-la-av-venezuela, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27255-pequenos-de-la-i-e-familia-sagrada-de-abancay-realizan-gran-feria-ecologica, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27253-policlinico-las-americas-de-abancay-realizo-campana-de-despistaje-de-diabetes, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27246-municipalidad-de-abancay-realiza-operativo-de-liberacion-de-zonas-rigidas-para-garantizar-el-orden-y-la-seguridad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27242-fallecio-musico-lambramino-alberto-sarmiento, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27234-mercados-obreros-y-agricultores-se-movilizaran-en-respaldo-al-paro-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27228-abanquino-maykol-velasque-gana-la-maraton-mas-alta-del-mundo, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27220-anuncian-organizacion-del-segundo-festival-gastronomico-apu-tallarin-tamburco-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27219-continua-con-los-trabajos-de-remodelacion-y-ampliacion-del-estadio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27211-con-gran-exito-se-realizo-el-i-concurso-de-canto-y-poesia-a-mi-abancay-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27201-abancay-contara-con-pool-de-maquinaria-pesada-para-la-atencion-de-emergencias-en-toda-la-region, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27187-raul-pena-inaugura-nueva-infraestructura-vial-que-beneficia-a-cientos-de-vecinos, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27185-alcalde-raul-pena-brinda-su-respaldo-al-club-cienciano-junior, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27178-periodistas-visitan-obras-ejecutadas-por-el-gobierno-regional-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27177-reunion-entre-la-municipalidad-de-abancay-y-el-programa-gfp-subnacional-de-la-cooperacion-suiza-impulsa-mejoras-en-la-gestion-publica-municipal, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27166-beneficencia-de-abancay-inauguro-obras-de-remodelacion-en-el-cementerio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27165-hoy-se-realizara-el-simulacro-nacional-multipeligro-de-sismo-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: resource://gre/actors/ContentMetaChild.sys.mjs, line 179: InvalidStateError: JSWindowActorChild.sendAsyncMessage: JSWindowActorChild cannot send at the moment
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27160-facultad-de-educacion-y-ciencias-sociales-de-la-unamba-realizo-induccion-a-nuevos-ingresantes, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27153-con-diversas-actividades-abancay-celebro-sus-150-anos-de-elevacion-de-villa-a-ciudad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27145-cementerio-de-condebamba-recibira-visita-de-familiares-de-5-mil-difuntos-enterrados, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27142-municipalidad-de-abancay-impulsa-la-educacion-con-la-i-feria-de-orientacion-vocacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27134-familia-de-4-integrantes-sufre-graves-quemaduras-por-deflagracion-de-gas-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27132-municipio-de-abancay-declara-feriado-provincial-el-lunes-4-de-noviembre, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27131-concierto-en-honor-a-los-150-anos-de-abancay-emociona-con-la-voz-de-margoth-mantilla, line 223: ReferenceError: Recaptcha is not defined
+1732555928445	Marionette	INFO	Stopped listening on port 2075
+Dynamically enable window occlusion 1
+1733247601094	geckodriver	INFO	Listening on 127.0.0.1:1503
+1733247604145	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 4" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileqormZX"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1733247604885	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1733247605162	Marionette	INFO	Listening on port 1511
+Read port: 1511
+WebDriver BiDi listening on ws://127.0.0.1:1504
+1733247605262	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript warning: https://pregon.com.pe/media/com_finder/js/autocompleter.js, line 290: unreachable code after return statement
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27415-realizan-con-exito-curso-taller-de-mejoramiento-de-la-produccion-del-traje-tipico-de-la-dama-abanquina, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27411-desconocido-rompe-lunas-de-local-sin-motivo-alguno-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27408-todo-va-quedando-listo-para-el-ii-festival-de-gastronomico-apu-tallarin-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27399-municipalidad-de-abancay-rindio-homenaje-postumo-a-la-sra-dely-ancco-gonzales, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27396-con-una-inversion-de-mas-de-3-3-millones-de-soles-el-complejo-multifuncional-pikichas-pronto-sera-inaugurado, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27395-talento-y-cultura-brillaron-en-la-ii-jornada-cultural-teatral-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27394-violento-choque-de-vehiculos-deja-danos-materiales-en-la-av-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27388-municipalidad-de-abancay-lidera-operativo-conjunto-para-combatir-el-uso-de-balanzas-adulteradas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27383-en-villa-ampay-nueva-comisaria-y-centro-de-refugio-para-victimas-de-violencia-familiar, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27373-ante-la-falta-de-patrullaje-4-ladrones-intentaron-robar-una-tienda-en-la-av-prado-alto, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27363-tres-ladrones-robaron-una-vivienda-aprovechando-ausencia-de-propietarios, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27361-hija-abanquina-dely-ancco-gonzales-fallecio-en-la-ciudad-de-lima, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27340-combi-de-la-linea-1-impacta-contra-volquete-en-pachachaca-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27333-puente-pachachaca-sera-iluminado-por-primera-vez-marcando-un-hito-de-progreso-y-revalorizacion-cultural, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27319-municipalidad-de-abancay-lanza-plan-de-acciones-para-una-navidad-segura-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27310-familiares-de-joven-que-fallecio-en-la-comisaria-de-abancay-exigen-justicia, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27307-municipalidad-de-abancay-trabaja-en-la-solucion-de-saldos-presupuestales-para-asegurar-nuevos-financiamientos, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27305-hospital-regional-de-abancay-cumple-61-anos-al-servicio-de-la-poblacion, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27304-municipalidad-de-abancay-reconoce-y-agradece-contribucion-de-destacados-escritores, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27294-inicio-la-xxxiii-reunion-del-directorio-de-la-red-latinoamericana-de-bosques-modelo, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27289-copiloto-de-accidente-de-mototaxi-fallecio-luego-que-le-amputaron-la-pierna, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27288-hospital-guillermo-diaz-de-la-vega-de-abancay-cumplira-61-anos-de-vida-institucional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27285-municipalidad-de-abancay-presente-en-conmemoracion-del-dia-mundial-de-las-victimas-de-accidentes-de-transito, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27283-delegacion-de-la-i-e-la-salle-abancay-participan-en-los-juegos-florales-escolares-nacionales-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27278-autoridades-y-poblacion-de-abancay-defienden-hospital-guillermo-diaz, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27275-conductor-en-aparente-estado-de-ebriedad-colisiono-su-motocarga-con-un-poste-y-copiloto-queda-grave, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27270-vecinos-se-enfrentaron-a-riachuelos-para-que-sus-viviendas-no-sean-inundadas, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27266-autoridades-izaron-el-pabellon-nacional-en-abancay, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27262-alcalde-raul-pena-reafirma-su-compromiso-con-el-deporte-escolar-y-el-empoderamiento-femenino-en-el-futbol-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27260-tenso-momento-entre-policias-y-comerciantes-del-mercado-en-la-av-venezuela, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27255-pequenos-de-la-i-e-familia-sagrada-de-abancay-realizan-gran-feria-ecologica, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27253-policlinico-las-americas-de-abancay-realizo-campana-de-despistaje-de-diabetes, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27246-municipalidad-de-abancay-realiza-operativo-de-liberacion-de-zonas-rigidas-para-garantizar-el-orden-y-la-seguridad, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27242-fallecio-musico-lambramino-alberto-sarmiento, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27234-mercados-obreros-y-agricultores-se-movilizaran-en-respaldo-al-paro-nacional, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27228-abanquino-maykol-velasque-gana-la-maraton-mas-alta-del-mundo, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27220-anuncian-organizacion-del-segundo-festival-gastronomico-apu-tallarin-tamburco-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27219-continua-con-los-trabajos-de-remodelacion-y-ampliacion-del-estadio-de-condebamba, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27211-con-gran-exito-se-realizo-el-i-concurso-de-canto-y-poesia-a-mi-abancay-2024, line 223: ReferenceError: Recaptcha is not defined
+JavaScript error: https://pregon.com.pe/index.php/locales/item/27201-abancay-contara-con-pool-de-maquinaria-pesada-para-la-atencion-de-emergencias-en-toda-la-region, line 223: ReferenceError: Recaptcha is not defined
+1733247710990	Marionette	INFO	Stopped listening on port 1511
+Dynamically enable window occlusion 1

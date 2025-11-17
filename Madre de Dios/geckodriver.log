@@ -1,0 +1,1515 @@
+1728945413865	geckodriver	INFO	Listening on 127.0.0.1:1741
+1728945416925	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 2" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilexKAPks"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1728945417537	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1728945417727	Marionette	INFO	Listening on port 1751
+Read port: 1751
+WebDriver BiDi listening on ws://127.0.0.1:1742
+1728945417828	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1728945457643	Marionette	INFO	Stopped listening on port 1751
+Dynamically enable window occlusion 1
+JavaScript warning: https://pagead2.googlesyndication.com/bg/bBr4itKn7GH36s49-bSDDCoVjLXjnX63JY8XHPWnGls.js line 2 > eval line 3077 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1729540794571	geckodriver	INFO	Listening on 127.0.0.1:2635
+1729540797641	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileRvt00I"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1729540798165	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1729540798390	Marionette	INFO	Listening on port 2643
+WebDriver BiDi listening on ws://127.0.0.1:2636
+Read port: 2643
+1729540798633	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval line 6385 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1729540852679	Marionette	INFO	Stopped listening on port 2643
+JavaScript warning: https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval line 6385 > eval line 1 > eval line 1 > eval, line 1: Script terminated by timeout at:
+a@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval line 6385 > eval line 1 > eval line 1 > eval:1:24
+@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval line 6385 > eval line 1 > eval line 1 > eval:1:167
+Q1@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval line 6385 > eval line 1 > eval line 1 > eval:1:235
+B8@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval line 6385 > eval line 1 > eval line 1 > eval:1:47
+@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval:6385:50476
+Hc@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval:6385:31842
+o1@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval:6385:18162
+L@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval:6385:15123
+o1/<@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval:6385:18117
+OF</<@https://pagead2.googlesyndication.com/bg/icY1g6vuuJjaJEY7xrJYTSkfXHe6CkLx64UCzaLy73w.js line 2 > eval:6385:48205
+
+Dynamically enable window occlusion 1
+1729876368635	geckodriver	INFO	Listening on 127.0.0.1:3067
+1729876371723	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileokLDsE"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1729876372419	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1729876372635	Marionette	INFO	Listening on port 3075
+WebDriver BiDi listening on ws://127.0.0.1:3068
+Read port: 3075
+1729876372917	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1729876427557	Marionette	INFO	Stopped listening on port 3075
+JavaScript warning: https://tagmanager.smartadserver.com/3066/389067/smart.prebid.js, line 16: Script terminated by timeout at:
+9171/ne/</<@https://tagmanager.smartadserver.com/3066/389067/smart.prebid.js:16:9796
+
+JavaScript warning: https://pagead2.googlesyndication.com/bg/WqYGM8XWxxfYfqmbFHwiDdyBvPFKrTTEqLcuhhrG-xI.js line 2 > eval, line 7452: Script terminated by timeout at:
+nB@https://pagead2.googlesyndication.com/bg/WqYGM8XWxxfYfqmbFHwiDdyBvPFKrTTEqLcuhhrG-xI.js line 2 > eval:7452:20003
+CB/<@https://pagead2.googlesyndication.com/bg/WqYGM8XWxxfYfqmbFHwiDdyBvPFKrTTEqLcuhhrG-xI.js line 2 > eval:7452:10048
+aY</<@https://pagead2.googlesyndication.com/bg/WqYGM8XWxxfYfqmbFHwiDdyBvPFKrTTEqLcuhhrG-xI.js line 2 > eval:7452:49161
+
+Dynamically enable window occlusion 1
+1730230475301	geckodriver	INFO	Listening on 127.0.0.1:2003
+1730230478361	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 4" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileRNKo7e"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1730230478879	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1730230479072	Marionette	INFO	Listening on port 2011
+WebDriver BiDi listening on ws://127.0.0.1:2004
+Read port: 2011
+1730230479315	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1730230531089	Marionette	INFO	Stopped listening on port 2011
+Dynamically enable window occlusion 1
+1730385896968	geckodriver	INFO	Listening on 127.0.0.1:4930
+1730385900044	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 1" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileF3YxBv"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1730385900720	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1730385900997	Marionette	INFO	Listening on port 4938
+WebDriver BiDi listening on ws://127.0.0.1:4931
+Read port: 4938
+1730385901339	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1730385995508	Marionette	INFO	Stopped listening on port 4938
+Dynamically enable window occlusion 1
+1730388804507	geckodriver	INFO	Listening on 127.0.0.1:6018
+1730388807597	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 9" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilezj60Sn"
+1730388903587	geckodriver	INFO	Listening on 127.0.0.1:6056
+1730388906649	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 7" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilepNWc9m"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1730388907203	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1730388907430	Marionette	INFO	Listening on port 6064
+WebDriver BiDi listening on ws://127.0.0.1:6057
+Read port: 6064
+1730388907651	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1730389000275	Marionette	INFO	Stopped listening on port 6064
+Dynamically enable window occlusion 1
+1730389838140	geckodriver	INFO	Listening on 127.0.0.1:6479
+1730389841175	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileuCacUd"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1730389841812	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1730389842151	Marionette	INFO	Listening on port 6488
+WebDriver BiDi listening on ws://127.0.0.1:6480
+Read port: 6488
+1730389842352	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1730389874122	Marionette	INFO	Stopped listening on port 6488
+Dynamically enable window occlusion 1
+console.warn: services.settings: main/language-dictionaries sync interrupted by shutdown
+console.warn: services.settings: main/password-recipes sync interrupted by shutdown
+console.warn: services.settings: main/password-rules sync interrupted by shutdown
+console.warn: services.settings: main/addons-manager-settings sync interrupted by shutdown
+console.warn: services.settings: main/query-stripping sync interrupted by shutdown
+console.warn: services.settings: main/partitioning-exempt-urls sync interrupted by shutdown
+console.warn: services.settings: main/translations-wasm sync interrupted by shutdown
+console.warn: services.settings: main/search-config-overrides-v2 sync interrupted by shutdown
+console.warn: services.settings: main/fingerprinting-protection-overrides sync interrupted by shutdown
+console.warn: services.settings: main/top-sites sync interrupted by shutdown
+console.warn: services.settings: main/translations-models sync interrupted by shutdown
+console.warn: services.settings: main/devtools-compatibility-browsers sync interrupted by shutdown
+console.warn: services.settings: main/search-config-v2 sync interrupted by shutdown
+console.error: (new AbortError("IndexedDB: main/quicksuggest getLastModified() IndexedDB:  execute() A request was aborted, for example through a call to IDBTransaction.abort.", "resource://services-settings/IDBHelpers.sys.mjs", 16))
+1730389885681	geckodriver	INFO	Listening on 127.0.0.1:6665
+1730389888708	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilew9oy8n"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1730389889226	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1730389889438	Marionette	INFO	Listening on port 6675
+WebDriver BiDi listening on ws://127.0.0.1:6666
+Read port: 6675
+1730389889714	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1730389909170	Marionette	INFO	Stopped listening on port 6675
+Dynamically enable window occlusion 1
+1730816153672	geckodriver	INFO	Listening on 127.0.0.1:1929
+1730816156728	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilefR0D9u"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1730816157328	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1730816157541	Marionette	INFO	Listening on port 1937
+WebDriver BiDi listening on ws://127.0.0.1:1930
+Read port: 1937
+1730816157803	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Missing chrome or resource URL: chrome://browser/skin/aboutSessionRestore-window-icon.png
+Missing chrome or resource URL: chrome://browser/skin/abyss/img/waterfox-abyss-preview.svg
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1730816219083	Marionette	INFO	Stopped listening on port 1937
+Dynamically enable window occlusion 1
+JavaScript error: resource://gre/modules/CaptiveDetect.sys.mjs, line 20: : 
+JavaScript warning: https://pagead2.googlesyndication.com/bg/LKNVTCBmm8LONMAFh4vZaTIkTKvrw9NCcGbGJBxbjE8.js line 2 > eval line 2261 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1730816337851	geckodriver	INFO	Listening on 127.0.0.1:2136
+1730816340918	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 7" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileSqdXbf"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1730816341450	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1730816341733	Marionette	INFO	Listening on port 2144
+WebDriver BiDi listening on ws://127.0.0.1:2137
+Read port: 2144
+1730816342096	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1730816444712	Marionette	INFO	Stopped listening on port 2144
+Dynamically enable window occlusion 1
+1731338480579	geckodriver	INFO	Listening on 127.0.0.1:1362
+1731338483644	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 3" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileaI4XP3"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731338484303	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731338484533	Marionette	INFO	Listening on port 1370
+WebDriver BiDi listening on ws://127.0.0.1:1363
+Read port: 1370
+1731338484754	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731338530850	Marionette	INFO	Stopped listening on port 1370
+Dynamically enable window occlusion 1
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 654 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1731338624698	geckodriver	INFO	Listening on 127.0.0.1:1554
+1731338627782	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 5" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileTNFOx7"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731338628305	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731338628588	Marionette	INFO	Listening on port 1562
+WebDriver BiDi listening on ws://127.0.0.1:1555
+Read port: 1562
+1731338628819	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 3825 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Missing chrome or resource URL: chrome://browser/skin/aboutSessionRestore-window-icon.png
+Missing chrome or resource URL: chrome://browser/skin/abyss/img/waterfox-abyss-preview.svg
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731338679094	Marionette	INFO	Stopped listening on port 1562
+Dynamically enable window occlusion 1
+1731338890422	geckodriver	INFO	Listening on 127.0.0.1:1876
+1731338893487	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 7" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileb1glHF"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731338894036	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731338894287	Marionette	INFO	Listening on port 1884
+Read port: 1884
+WebDriver BiDi listening on ws://127.0.0.1:1877
+1731338894381	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 933 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731338939838	Marionette	INFO	Stopped listening on port 1884
+Dynamically enable window occlusion 1
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731339053657	geckodriver	INFO	Listening on 127.0.0.1:2109
+1731339056695	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile6BZwI0"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731339057191	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731339057451	Marionette	INFO	Listening on port 2117
+WebDriver BiDi listening on ws://127.0.0.1:2110
+Read port: 2117
+1731339057681	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 4515 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731339104924	Marionette	INFO	Stopped listening on port 2117
+Dynamically enable window occlusion 1
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731339324608	geckodriver	INFO	Listening on 127.0.0.1:2298
+1731339327696	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 9" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileccDsLb"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731339328191	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731339328450	Marionette	INFO	Listening on port 2306
+WebDriver BiDi listening on ws://127.0.0.1:2299
+Read port: 2306
+1731339328733	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 651 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731339374492	Marionette	INFO	Stopped listening on port 2306
+Dynamically enable window occlusion 1
+1731339416408	geckodriver	INFO	Listening on 127.0.0.1:2452
+1731339419457	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 3" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileVEsV6c"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731339419959	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731339420218	Marionette	INFO	Listening on port 2460
+WebDriver BiDi listening on ws://127.0.0.1:2453
+Read port: 2460
+1731339420450	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 7527 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731339467844	Marionette	INFO	Stopped listening on port 2460
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Dynamically enable window occlusion 1
+1731339673611	geckodriver	INFO	Listening on 127.0.0.1:2636
+1731339676644	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 7" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilewNYfgO"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731339677138	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731339677385	Marionette	INFO	Listening on port 2644
+WebDriver BiDi listening on ws://127.0.0.1:2637
+Read port: 2644
+1731339677615	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 1107 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/static/master/media/format/v3/teads-format.min.js, line 1: TypeError: this.vpaidAd is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731339726467	Marionette	INFO	Stopped listening on port 2644
+Dynamically enable window occlusion 1
+1731339867959	geckodriver	INFO	Listening on 127.0.0.1:2828
+1731339871015	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 9" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile8xlGvz"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731339871512	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731339871775	Marionette	INFO	Listening on port 2836
+WebDriver BiDi listening on ws://127.0.0.1:2829
+Read port: 2836
+1731339872005	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 7526 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731339917322	Marionette	INFO	Stopped listening on port 2836
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Dynamically enable window occlusion 1
+1731339945873	geckodriver	INFO	Listening on 127.0.0.1:3015
+1731339948935	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilesWKu6q"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731339949455	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731339949709	Marionette	INFO	Listening on port 3023
+WebDriver BiDi listening on ws://127.0.0.1:3016
+Read port: 3023
+1731339949919	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 522 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731339992619	Marionette	INFO	Stopped listening on port 3023
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Dynamically enable window occlusion 1
+1731341063786	geckodriver	INFO	Listening on 127.0.0.1:3317
+1731341066829	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileOWHhiQ"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731341067363	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731341067621	Marionette	INFO	Listening on port 3326
+Read port: 3326
+WebDriver BiDi listening on ws://127.0.0.1:3318
+1731341067715	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 801 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731341112900	Marionette	INFO	Stopped listening on port 3326
+Dynamically enable window occlusion 1
+1731341406641	geckodriver	INFO	Listening on 127.0.0.1:3493
+1731341409697	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 4" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilepjKTI3"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731341410217	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731341410480	Marionette	INFO	Listening on port 3502
+WebDriver BiDi listening on ws://127.0.0.1:3494
+Read port: 3502
+1731341410682	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 3300 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731341454388	Marionette	INFO	Stopped listening on port 3502
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Dynamically enable window occlusion 1
+1731341674063	geckodriver	INFO	Listening on 127.0.0.1:3705
+1731341677143	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileU4BYBz"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731341677735	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731341678015	Marionette	INFO	Listening on port 3713
+WebDriver BiDi listening on ws://127.0.0.1:3706
+Read port: 3713
+1731341678247	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1731342341778	Marionette	INFO	Stopped listening on port 3713
+Dynamically enable window occlusion 1
+ng command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilejiDDbE"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731341730674	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731341730925	Marionette	INFO	Listening on port 3743
+WebDriver BiDi listening on ws://127.0.0.1:3736
+Read port: 3743
+1731341731136	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 4607 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: resource://gre/actors/ContentMetaChild.sys.mjs, line 179: InvalidStateError: JSWindowActorChild.sendAsyncMessage: JSWindowActorChild cannot send at the moment
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731341776152	Marionette	INFO	Stopped listening on port 3743
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Dynamically enable window occlusion 1
+1731341831117	geckodriver	INFO	Listening on 127.0.0.1:3891
+1731341834173	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 2" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile7qcXw9"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731341834663	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731341834941	Marionette	INFO	Listening on port 3899
+WebDriver BiDi listening on ws://127.0.0.1:3892
+Read port: 3899
+1731341835142	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 3565 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731341876125	Marionette	INFO	Stopped listening on port 3899
+Dynamically enable window occlusion 1
+1731342340462	geckodriver	INFO	Listening on 127.0.0.1:4136
+1731342343517	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 7" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileV4t7XV"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731342344042	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731342344325	Marionette	INFO	Listening on port 4144
+WebDriver BiDi listening on ws://127.0.0.1:4137
+Read port: 4144
+1731342344560	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 5491 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731342390464	Marionette	INFO	Stopped listening on port 4144
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Dynamically enable window occlusion 1
+1731342857432	geckodriver	INFO	Listening on 127.0.0.1:4325
+1731342860498	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile4lJrGb"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731342861005	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731342861270	Marionette	INFO	Listening on port 4333
+WebDriver BiDi listening on ws://127.0.0.1:4326
+Read port: 4333
+1731342861473	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 7280 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731342906116	Marionette	INFO	Stopped listening on port 4333
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Dynamically enable window occlusion 1
+1731343733465	geckodriver	INFO	Listening on 127.0.0.1:4628
+1731343736510	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 9" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilej2Vjx5"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731343737008	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731343737256	Marionette	INFO	Listening on port 4636
+WebDriver BiDi listening on ws://127.0.0.1:4629
+Read port: 4636
+1731343737500	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 7532 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731343794753	Marionette	INFO	Stopped listening on port 4636
+Dynamically enable window occlusion 1
+1731343992070	geckodriver	INFO	Listening on 127.0.0.1:4795
+1731343995127	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileSZ9PGc"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731343995678	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731343995931	Marionette	INFO	Listening on port 4804
+Read port: 4804
+WebDriver BiDi listening on ws://127.0.0.1:4796
+1731343996026	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/MWPQWFyFjv3_huZMZjN5dSae-XtIFck4rY9Dm3-smQ4.js line 2 > eval line 4365 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1731344035864	Marionette	INFO	Stopped listening on port 4804
+Dynamically enable window occlusion 1
+1731344091581	geckodriver	INFO	Listening on 127.0.0.1:5024
+1731344094653	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 5" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilel6RLu0"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731344095193	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731344095462	Marionette	INFO	Listening on port 5038
+WebDriver BiDi listening on ws://127.0.0.1:5025
+Read port: 5038
+1731344095701	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1731344185709	Marionette	INFO	Stopped listening on port 5038
+Dynamically enable window occlusion 1
+1731949344338	geckodriver	INFO	Listening on 127.0.0.1:5011
+1731949347394	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 2" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileXmABmx"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731949347943	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731949348203	Marionette	INFO	Listening on port 5019
+WebDriver BiDi listening on ws://127.0.0.1:5012
+Read port: 5019
+1731949348432	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1731949450154	Marionette	INFO	Stopped listening on port 5019
+JavaScript warning: https://inforegion.pe/wp-content/cache/wpo-minify/1731724285/assets/wpo-minify-footer-89cb1350.min.js, line 67: Script terminated by timeout at:
+An@https://inforegion.pe/wp-content/cache/wpo-minify/1731724285/assets/wpo-minify-footer-89cb1350.min.js:67:192521
+
+Dynamically enable window occlusion 1
+1731949735026	geckodriver	INFO	Listening on 127.0.0.1:5307
+1731949738091	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilewQ3WYy"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1731949738608	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1731949738809	Marionette	INFO	Listening on port 5315
+WebDriver BiDi listening on ws://127.0.0.1:5308
+Read port: 5315
+1731949739036	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/tvWZRDgW8GiczvjDq71-DNu9hMqG-SzA9YR6lXm4RXI.js line 2 > eval line 1986 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://static.xx.fbcdn.net/rsrc.php/v3/y7/r/3cODEJaYEnJ.js, line 276: Script terminated by timeout at:
+a/<@https://static.xx.fbcdn.net/rsrc.php/v3/y7/r/3cODEJaYEnJ.js:276:113
+
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: resource://gre/actors/ContentMetaChild.sys.mjs, line 179: InvalidStateError: JSWindowActorChild.sendAsyncMessage: JSWindowActorChild cannot send at the moment
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+console.warn: WindowsJumpLists: "Failed to fetch favicon for " "https://noticias.madrededios.com/articulo/local/madre-de-dios/20240221064855024811.html" ({})
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/tvWZRDgW8GiczvjDq71-DNu9hMqG-SzA9YR6lXm4RXI.js line 2 > eval line 3279 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/tvWZRDgW8GiczvjDq71-DNu9hMqG-SzA9YR6lXm4RXI.js line 2 > eval line 7272 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Missing chrome or resource URL: chrome://browser/skin/aboutSessionRestore-window-icon.png
+Missing chrome or resource URL: chrome://browser/skin/abyss/img/waterfox-abyss-preview.svg
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Missing chrome or resource URL: chrome://browser/skin/aboutSessionRestore-window-icon.png
+Missing chrome or resource URL: chrome://browser/skin/abyss/img/waterfox-abyss-preview.svg
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: resource://gre/actors/ContentMetaChild.sys.mjs, line 179: InvalidStateError: JSWindowActorChild.sendAsyncMessage: JSWindowActorChild cannot send at the moment
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/tvWZRDgW8GiczvjDq71-DNu9hMqG-SzA9YR6lXm4RXI.js line 2 > eval line 4372 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+console.warn: WindowsJumpLists: "Failed to fetch favicon for " "https://noticias.madrededios.com/articulo/local/senamhi-confirma-que-decimo-friaje-afectara/20230725064510024192.html" ({})
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/tvWZRDgW8GiczvjDq71-DNu9hMqG-SzA9YR6lXm4RXI.js line 2 > eval line 1150 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://static.xx.fbcdn.net/rsrc.php/v3/y7/r/3cODEJaYEnJ.js, line 276: Script terminated by timeout at:
+a/<@https://static.xx.fbcdn.net/rsrc.php/v3/y7/r/3cODEJaYEnJ.js:276:113
+
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015, line 1: Script terminated by timeout at:
+104/T/<@https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015:1:11646
+t@https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015:1:11507
+
+1731950804516	Marionette	INFO	Stopped listening on port 5315
+Dynamically enable window occlusion 1
+1732556204037	geckodriver	INFO	Listening on 127.0.0.1:2245
+1732556207097	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilevwe6bw"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732556207647	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732556207906	Marionette	INFO	Listening on port 2253
+Read port: 2253
+WebDriver BiDi listening on ws://127.0.0.1:2246
+1732556207992	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP, line 358: Script terminated by timeout at:
+Yl@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:358:728
+an@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:368:720
+OI/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:722:187
+h.xl/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:662:126
+h.xl/c/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:418
+
+1732556358262	Marionette	INFO	Stopped listening on port 2253
+Dynamically enable window occlusion 1
+1732556441110	geckodriver	INFO	Listening on 127.0.0.1:2558
+1732556444162	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 9" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile0EWnDB"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732556444712	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732556444973	Marionette	INFO	Listening on port 2566
+WebDriver BiDi listening on ws://127.0.0.1:2559
+Read port: 2566
+1732556445212	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP, line 662: Script terminated by timeout at:
+h.Uh@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:662:487
+get@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:119
+stop@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:87
+h.xl/c/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:410
+
+1732556502193	Marionette	INFO	Stopped listening on port 2566
+Dynamically enable window occlusion 1
+_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732556496350	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732556496619	Marionette	INFO	Listening on port 2637
+WebDriver BiDi listening on ws://127.0.0.1:2630
+Read port: 2637
+1732556496839	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP, line 183: Script terminated by timeout at:
+Vc@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:183:33
+Vc@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:183:189
+Vc@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:183:189
+jn@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:369:457
+hn.prototype.flush@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:373:337
+hn.prototype.push@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:371:431
+an@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:368:773
+OI/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:722:187
+h.xl/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:662:126
+h.xl/c/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:418
+
+1732556643522	Marionette	INFO	Stopped listening on port 2637
+Dynamically enable window occlusion 1
+	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP, line 662: Script terminated by timeout at:
+h.Uh@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:662:487
+get@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:119
+stop@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:87
+h.xl/c/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:410
+
+1732556778667	Marionette	INFO	Stopped listening on port 2719
+Dynamically enable window occlusion 1
+_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732556774549	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732556774818	Marionette	INFO	Listening on port 2795
+WebDriver BiDi listening on ws://127.0.0.1:2788
+Read port: 2795
+1732556775059	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP, line 157: Script terminated by timeout at:
+ob@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:157:128
+Yl@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:358:682
+an@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:368:720
+OI/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:722:187
+h.xl/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:662:126
+h.xl/c/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:418
+
+1732556857744	Marionette	INFO	Stopped listening on port 2795
+Dynamically enable window occlusion 1
+e.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732556832540	Marionette	INFO	Listening on port 2859
+WebDriver BiDi listening on ws://127.0.0.1:2852
+Read port: 2859
+1732556832754	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1732556873230	geckodriver	INFO	Listening on 127.0.0.1:3215
+1732556876275	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilelIGu7Y"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732556876827	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732556877064	Marionette	INFO	Listening on port 3223
+Read port: 3223
+WebDriver BiDi listening on ws://127.0.0.1:3216
+1732556877153	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript warning: https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200, line 184: Script terminated by timeout at:
+ib@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:184:159
+gB/<@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:594:168
+ib@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:184:204
+gB@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:594:135
+hB/<@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:594:111
+
+1732556962802	Marionette	INFO	Stopped listening on port 3223
+Dynamically enable window occlusion 1
+1732556976704	geckodriver	INFO	Listening on 127.0.0.1:3423
+1732556979804	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 4" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileoiaxUx"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732556980922	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732556981215	Marionette	INFO	Listening on port 3432
+Read port: 3432
+WebDriver BiDi listening on ws://127.0.0.1:3424
+1732556981329	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Missing chrome or resource URL: chrome://browser/skin/aboutSessionRestore-window-icon.png
+Missing chrome or resource URL: chrome://browser/skin/abyss/img/waterfox-abyss-preview.svg
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+Missing chrome or resource URL: chrome://browser/skin/aboutSessionRestore-window-icon.png
+Missing chrome or resource URL: chrome://browser/skin/abyss/img/waterfox-abyss-preview.svg
+JavaScript warning: https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200, line 533: Script terminated by timeout at:
+Xw@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:533:818
+my@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:553:137
+Az@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:573:273
+Dz@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:576:7
+Hz/b.push@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:580:320
+Hz/b.push@https://www.googletagmanager.com/gtag/js?id=G-H8NS8MT9W4&l=dataLayer&cx=c&gtm=457e4bk0za200:587:170
+yz@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:580:496
+BD@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:646:36
+wD@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:645:339
+ED/<@https://www.googletagmanager.com/gtag/js?id=G-DZD8C8RYLW&l=dataLayer&cx=c&gtm=457e4bk0za200:649:136
+
+1732557058457	Marionette	INFO	Stopped listening on port 3432
+Dynamically enable window occlusion 1
+1732557078828	geckodriver	INFO	Listening on 127.0.0.1:3627
+1732557081894	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile3Zs3sD"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732557082389	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732557082648	Marionette	INFO	Listening on port 3635
+WebDriver BiDi listening on ws://127.0.0.1:3628
+Read port: 3635
+1732557082869	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1732557253867	Marionette	INFO	Stopped listening on port 3635
+Dynamically enable window occlusion 1
+1732560172357	geckodriver	INFO	Listening on 127.0.0.1:4458
+1732560175455	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 9" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilelHTwRD"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732560176175	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732560176483	Marionette	INFO	Listening on port 4468
+WebDriver BiDi listening on ws://127.0.0.1:4459
+Read port: 4468
+1732560176751	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1732899477710	geckodriver	INFO	Listening on 127.0.0.1:1797
+1732899480793	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilesEPKP7"
+1732899539634	geckodriver	INFO	Listening on 127.0.0.1:1855
+1732899542700	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilew997yX"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732899543232	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732899543391	Marionette	INFO	Listening on port 1865
+WebDriver BiDi listening on ws://127.0.0.1:1856
+Read port: 1865
+1732899543547	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1732899577290	Marionette	INFO	Stopped listening on port 1865
+Dynamically enable window occlusion 1
+console.error: (new Error("Polling for changes failed: NetworkError: Network request failed.", "resource://services-settings/remote-settings.sys.mjs", 324))
+1732900930406	geckodriver	INFO	Listening on 127.0.0.1:2276
+1732901052469	geckodriver	INFO	Listening on 127.0.0.1:2285
+1732901055523	mozrunner::runner	INFO	Running command: "C:/Program Files/Mozilla Firefox/firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disable- ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileLe4wOU"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732901056052	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732901056291	Marionette	INFO	Listening on port 2294
+WebDriver BiDi listening on ws://127.0.0.1:2286
+Read port: 2294
+1732901056465	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP, line 156: Script terminated by timeout at:
+ib@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:156:159
+hn.prototype.flush@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:373:268
+hn.prototype.push@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:371:431
+an@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:368:773
+OI/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:722:187
+h.xl/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:662:126
+h.xl/c/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:418
+
+1732901092578	Marionette	INFO	Stopped listening on port 2294
+Dynamically enable window occlusion 1
+console.error: services.settings: 
+Object
+  - prototype Object
+    - columnNumber = 0
+    - data = null
+    - filename = resource://gre/modules/ServiceRequest.sys.mjs
+    - lineNumber = 127
+    - location = {"name":"open","filename":"resource://gre/modules/ServiceRequest.sys.mjs","sourceId":25,"lineNumber":127,"columnNumber":11,"asyncCause":null,"asyncCaller":null,"caller":{"filename":"resource://services-settings/Utils.sys.mjs","name":"fetch/<","sourceId":24,"lineNumber":268,"columnNumber":15,"asyncCause":null,"asyncCaller":null,"caller":{"filename":"resource://services-settings/Utils.sys.mjs","name":"fetch","sourceId":24,"lineNumber":219,"columnNumber":12,"asyncCause":null,"asyncCaller":null,"caller":{"filename":"resource://services-settings/RemoteSettingsClient.sys.mjs","name":"_validateCollectionSignature","sourceId":22,"lineNumber":1012,"columnNumber":47,"asyncCause":null,"asyncCaller":null,"caller":{"filename":"resource://services-settings/RemoteSettingsClient.sys.mjs","name":"maybeSync","sourceId":22,"lineNumber":729,"columnNumber":26,"asyncCause":null,"asyncCaller":null,"caller":null,"formattedStack":"maybeSync@resource://services-settings/RemoteSettingsClient.sys.mjs:729:26\n","nativeSavedFrame":{}},"formattedStack":"_validateCollectionSignature@resource://services-settings/RemoteSettingsClient.sys.mjs:1012:47\nmaybeSync@resource://services-settings/RemoteSettingsClient.sys.mjs:729:26\n","nativeSavedFrame":{}},"formattedStack":"fetch@resource://services-settings/Utils.sys.mjs:219:12\n_validateCollectionSignature@resource://services-settings/RemoteSettingsClient.sys.mjs:1012:47\nmaybeSync@resource://services-settings/RemoteSettingsClient.sys.mjs:729:26\n","nativeSavedFrame":{}},"formattedStack":"fetch/<@resource://services-settings/Utils.sys.mjs:268:15\nfetch@resource://services-settings/Utils.sys.mjs:219:12\n_validateCollectionSignature@resource://services-settings/RemoteSettingsClient.sys.mjs:1012:47\nmaybeSync@resource://services-settings/RemoteSettingsClient.sys.mjs:729:26\n","nativeSavedFrame":{}},"formattedStack":"open@resource://gre/modules/ServiceRequest.sys.mjs:127:11\nfetch/<@resource://services-settings/Utils.sys.mjs:268:15\nfetch@resource://services-settings/Utils.sys.mjs:219:12\n_validateCollectionSignature@resource://services-settings/RemoteSettingsClient.sys.mjs:1012:47\nmaybeSync@resource://services-settings/RemoteSettingsClient.sys.mjs:729:26\n","nativeSavedFrame":{}}
+    - message = 
+    - name = 
+    - result = 2152071198
+    - stack = open@resource://gre/modules/ServiceRequest.sys.mjs:127:11|fetch/<@resource://services-settings/Utils.sys.mjs:268:15|fetch@resource://services-settings/Utils.sys.mjs:219:12|_validateCollectionSignature@resource://services-settings/RemoteSettingsClient.sys.mjs:1012:47|maybeSync@resource://services-settings/RemoteSettingsClient.sys.mjs:729:26|
+  - prototype Object
+console.warn: services.settings: main/search-config-v2 sync interrupted by shutdown
+console.error: ({details:{id:"9cee02bd-bc7a-cacc-333f-61dbc4575260", last_modified:1728419357989, bucket:"main", collection:"translations-models", host:"firefox.settings.services.mozilla.com"}})
+1732901424985	geckodriver	INFO	Listening on 127.0.0.1:2541
+1732901428047	mozrunner::runner	INFO	Running command: "C:/Program Files/Mozilla Firefox/firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disable- ... 2" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile9GuqhI"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732901428528	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732901428700	Marionette	INFO	Listening on port 2551
+WebDriver BiDi listening on ws://127.0.0.1:2542
+Read port: 2551
+1732901428869	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP, line 662: Script terminated by timeout at:
+h.Uh@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:662:487
+get@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:119
+stop@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:87
+h.xl/c/<@https://www.googletagmanager.com/gtag/js?id=GT-KT4XSSP:661:410
+
+1732901516152	Marionette	INFO	Stopped listening on port 2551
+Dynamically enable window occlusion 1
+_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732901490059	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732901490283	Marionette	INFO	Listening on port 2647
+WebDriver BiDi listening on ws://127.0.0.1:2638
+Read port: 2647
+1732901490476	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1732901569142	Marionette	INFO	Stopped listening on port 2647
+JavaScript warning: https://inforegion.pe/wp-content/cache/wpo-minify/1732129144/assets/wpo-minify-footer-89cb1350.min.js, line 67: Script terminated by timeout at:
+An@https://inforegion.pe/wp-content/cache/wpo-minify/1732129144/assets/wpo-minify-footer-89cb1350.min.js:67:192521
+
+Dynamically enable window occlusion 1
+1732902071861	geckodriver	INFO	Listening on 127.0.0.1:3015
+1732902074895	mozrunner::runner	INFO	Running command: "C:/Program Files/Mozilla Firefox/firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disable- ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileK6thsQ"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732902075392	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732902075551	Marionette	INFO	Listening on port 3026
+WebDriver BiDi listening on ws://127.0.0.1:3016
+Read port: 3026
+1732902075716	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript warning: https://static.cloudflareinsights.com/beacon.min.js, line 1: Script terminated by timeout at:
+o@https://static.cloudflareinsights.com/beacon.min.js:1:18291
+104/e.onLCP/</c<@https://static.cloudflareinsights.com/beacon.min.js:1:18393
+104/T/<@https://static.cloudflareinsights.com/beacon.min.js:1:11636
+t@https://static.cloudflareinsights.com/beacon.min.js:1:11507
+
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1732902141499	Marionette	INFO	Stopped listening on port 3026
+JavaScript warning: https://inforegion.pe/wp-content/cache/wpo-minify/1732129144/assets/wpo-minify-footer-89cb1350.min.js, line 67: Script terminated by timeout at:
+An@https://inforegion.pe/wp-content/cache/wpo-minify/1732129144/assets/wpo-minify-footer-89cb1350.min.js:67:192521
+
+Dynamically enable window occlusion 1
+1732902210782	geckodriver	INFO	Listening on 127.0.0.1:3213
+1732902213812	mozrunner::runner	INFO	Running command: "C:/Program Files/Mozilla Firefox/firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disable- ... 4" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileDNWAH1"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732902214331	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732902214539	Marionette	INFO	Listening on port 3223
+WebDriver BiDi listening on ws://127.0.0.1:3214
+Read port: 3223
+1732902214726	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1732902279989	Marionette	INFO	Stopped listening on port 3223
+Dynamically enable window occlusion 1
+1732906957180	geckodriver	INFO	Listening on 127.0.0.1:4405
+1732906960227	mozrunner::runner	INFO	Running command: "C:/Program Files/Mozilla Firefox/firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disable- ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileSkRv1K"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732906960805	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732906961044	Marionette	INFO	Listening on port 4414
+WebDriver BiDi listening on ws://127.0.0.1:4406
+Read port: 4414
+1732906961300	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript warning: https://static.cloudflareinsights.com/beacon.min.js, line 1: Script terminated by timeout at:
+o@https://static.cloudflareinsights.com/beacon.min.js:1:18291
+104/e.onLCP/</c<@https://static.cloudflareinsights.com/beacon.min.js:1:18393
+104/T/<@https://static.cloudflareinsights.com/beacon.min.js:1:11636
+t@https://static.cloudflareinsights.com/beacon.min.js:1:11507
+
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1732907057540	Marionette	INFO	Stopped listening on port 4414
+Dynamically enable window occlusion 1
+1732907187752	geckodriver	INFO	Listening on 127.0.0.1:4733
+1732907190799	mozrunner::runner	INFO	Running command: "C:/Program Files/Mozilla Firefox/firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disable- ... 4" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilev3rR3q"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732907191348	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732907191566	Marionette	INFO	Listening on port 4744
+WebDriver BiDi listening on ws://127.0.0.1:4734
+Read port: 4744
+1732907191820	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1732907279548	Marionette	INFO	Stopped listening on port 4744
+JavaScript warning: https://inforegion.pe/wp-content/cache/wpo-minify/1732129144/assets/wpo-minify-footer-89cb1350.min.js, line 67: Script terminated by timeout at:
+An@https://inforegion.pe/wp-content/cache/wpo-minify/1732129144/assets/wpo-minify-footer-89cb1350.min.js:67:192521
+
+Dynamically enable window occlusion 1
+1732907383135	geckodriver	INFO	Listening on 127.0.0.1:4984
+1732907386149	mozrunner::runner	INFO	Running command: "C:/Program Files/Mozilla Firefox/firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disable- ... 5" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofilenoXb9l"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732907386692	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732907386906	Marionette	INFO	Listening on port 4994
+WebDriver BiDi listening on ws://127.0.0.1:4985
+Read port: 4994
+1732907387161	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1732907684203	Marionette	INFO	Stopped listening on port 4994
+Dynamically enable window occlusion 1
+ng command: "C:/Program Files/Mozilla Firefox/firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disable- ... 6" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileyqFLHO"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732907684490	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732907684705	Marionette	INFO	Listening on port 5285
+WebDriver BiDi listening on ws://127.0.0.1:5276
+Read port: 5285
+1732907684913	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1732907770289	Marionette	INFO	Stopped listening on port 5285
+JavaScript warning: https://inforegion.pe/wp-content/cache/wpo-minify/1732129144/assets/wpo-minify-footer-6d281e18.min.js, line 241: Script terminated by timeout at:
+init/<@https://inforegion.pe/wp-content/cache/wpo-minify/1732129144/assets/wpo-minify-footer-6d281e18.min.js:241:44
+
+Dynamically enable window occlusion 1
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+console.error: "Could not download new icon" ({})
+1732908000065	geckodriver	INFO	Listening on 127.0.0.1:5591
+1732908003113	mozrunner::runner	INFO	Running command: "C:/Program Files/Mozilla Firefox/firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disable- ... 2" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofileqfThRK"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1732908003638	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1732908003835	Marionette	INFO	Listening on port 5601
+WebDriver BiDi listening on ws://127.0.0.1:5592
+Read port: 5601
+1732908004083	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1732908060919	Marionette	INFO	Stopped listening on port 5601
+Dynamically enable window occlusion 1
+1733247990398	geckodriver	INFO	Listening on 127.0.0.1:1883
+1733247993428	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--start-maximized" "--no-sandbox" "--disab ... 4" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\jktm0\\AppData\\Local\\Temp\\rust_mozprofile33vfqZ"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1733247993975	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-start-maximized"
+console.error: "Warning: unrecognized command line flag" "-disable-dev-shm-usage"
+1733247994163	Marionette	INFO	Listening on port 1891
+WebDriver BiDi listening on ws://127.0.0.1:1884
+Read port: 1891
+1733247994439	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+JavaScript error: https://a.teads.tv/page/124733/tag, line 25: TypeError: passbackSlot is undefined
+1733248163498	Marionette	INFO	Stopped listening on port 1891
+Dynamically enable window occlusion 1
